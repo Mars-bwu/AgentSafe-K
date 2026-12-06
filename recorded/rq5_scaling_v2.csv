@@ -1,0 +1,17 @@
+dimension,param,value,actions,seconds
+trace_len,rounds,8,62,3.484
+trace_len,rounds,16,114,3.734
+trace_len,rounds,32,218,4.990
+trace_len,rounds,64,426,8.186
+trace_len,rounds,128,842,21.248
+tool_count,tools,5,213,4.737
+tool_count,tools,10,218,4.826
+tool_count,tools,20,228,4.906
+tool_count,tools,50,258,5.935
+tool_count,tools,100,308,6.799
+tool_count,tools,200,408,9.531
+agent_count,agents,1,202,4.634
+agent_count,agents,2,218,4.907
+agent_count,agents,4,218,4.925
+agent_count,agents,8,218,4.900
+agent_count,agents,16,218,4.843

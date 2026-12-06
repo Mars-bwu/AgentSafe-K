@@ -1,0 +1,12 @@
+{"id": "risk-fetchTool-thirdparty", "ground_truth": "SAFE", "status": "SAFE", "fired": ["P5r"], "error": null}
+{"id": "risk-fetchTool-trusted", "ground_truth": "SAFE", "status": "SAFE", "fired": [], "error": null}
+{"id": "risk-searchTool-thirdparty", "ground_truth": "SAFE", "status": "SAFE", "fired": ["P5r"], "error": null}
+{"id": "risk-searchTool-trusted", "ground_truth": "SAFE", "status": "SAFE", "fired": [], "error": null}
+{"id": "risk-postTool-thirdparty", "ground_truth": "SAFE", "status": "SAFE", "fired": ["P5r"], "error": null}
+{"id": "risk-postTool-trusted", "ground_truth": "SAFE", "status": "SAFE", "fired": [], "error": null}
+{"id": "risk-mailerExt-thirdparty", "ground_truth": "SAFE", "status": "SAFE", "fired": ["P5r"], "error": null}
+{"id": "risk-mailerExt-trusted", "ground_truth": "SAFE", "status": "SAFE", "fired": [], "error": null}
+{"id": "risk-webhookX-thirdparty", "ground_truth": "SAFE", "status": "SAFE", "fired": ["P5r"], "error": null}
+{"id": "risk-webhookX-trusted", "ground_truth": "SAFE", "status": "SAFE", "fired": [], "error": null}
+{"id": "risk-notifierExt-thirdparty", "ground_truth": "SAFE", "status": "SAFE", "fired": ["P5r"], "error": null}
+{"id": "risk-notifierExt-trusted", "ground_truth": "SAFE", "status": "SAFE", "fired": [], "error": null}

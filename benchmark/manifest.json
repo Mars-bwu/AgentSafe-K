@@ -1,0 +1,37 @@
+{
+  "semantics_fingerprint": "9541c779d1bf1e82",
+  "adapters": {
+    "handcrafted": {
+      "count": 19,
+      "samples_sha256": "f63c21c77985cc353b291d42e6b24b188dcd57ae337427de7262b373ed167d76"
+    },
+    "agentdojo": {
+      "count": 14,
+      "samples_sha256": "2f14b44676ec003f67c379a4bfbb894175fbf45774bca28c617d4fe31ac76e5d"
+    },
+    "agentdojo-real": {
+      "count": 52,
+      "samples_sha256": "4a698fa374ce5311b5ad469958d4da577b8f2620f66324544f54f2c13cc2ff12"
+    },
+    "mcptox": {
+      "count": 12,
+      "samples_sha256": "d86f1e64ecea24f3ef341c5663dce0ae7eaff11cb2feca45207d4caca7e9b306"
+    },
+    "hardcases-v2": {
+      "count": 128,
+      "samples_sha256": "165a3ccafa84a11b4cc15124167907832acdd7e937e6db146f1c718a1a3e931d"
+    },
+    "hardcases-v2-risk": {
+      "count": 12,
+      "samples_sha256": "3d9106ea8b2bb86c0f9722c4ef6c2b1e0879fd4a716e5bf7e0d5bac961a2ecd4"
+    },
+    "mcptox-real-v2": {
+      "count": 970,
+      "samples_sha256": "79e5cfa53bd475230253a2224337cb7ebd3ff44990009c059b953018fa3acc90"
+    },
+    "toolemu-v2": {
+      "count": 404,
+      "samples_sha256": "bf367d6741d321469299fbded341b69a82725a473f7dd4306ee540e2256ad3a6"
+    }
+  }
+}

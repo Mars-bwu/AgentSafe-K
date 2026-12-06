@@ -1,0 +1,8 @@
+configuration,tools,EF_attack,AG_safe
+dev-assistant,13,SAT,no
+team-ops,7,SAT,no
+data-analyst,9,SAT,no
+research-agent,6,SAT,no
+untrusted-plugin,14,SAT,no
+readonly-fs,6,unsat,HOLDS
+send-only,1,unsat,HOLDS
